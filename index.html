@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container { 
+    width: 90%;           
+    max-width: 420px;    
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.heading h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.timer h2 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.btn-group {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+button {
+    flex: 1 1 45%; 
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.btnone { background: #00bcd4; }
+.btntwo { background: #f44336; }
+.btnthree { background: #ff9800; flex: 1 1 100%; } 
+.btnfour { background: #4caf50; }
+.btnfive { background: #2196f3; }
+
+.footer {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+@media (min-width: 768px) {
+    .heading h1 { font-size: 32px; }
+    .timer h2 { font-size: 56px; }
+}
+    
+</style>
+
+<body>
+    <section class="container">
+        <div class="heading">
+            <h1>Pomodoro Timer</h1>
+        </div>
+        <div class="timer">
+            <h2 id="timer">25:00</h2>
+        </div>
+        <div class="btn-group"> 
+            <button id="starttimer" class="btnone" onclick="starttimer()">Start</button>
+            <button id="stoptimer" class="btntwo" onclick="stoptimer()">Stop</button>
+        </div>
+        <div class="btn-group"> 
+            <button id="resettimer" class="btnthree" onclick="resettimer()">Reset</button>
+        </div>
+        <div class="btn-group">
+            <button id="shortbreak" class="btnfour" onclick="shortbreak()">Short Break</button>
+            <button id="longbreak" class="btnfive" onclick="longbreak()">Long Break</button>
+        </div>
+        <div class="footer">
+            <span>Made With 🌙 by Moasab Baloch</span>
+        </div>
+    </section>
+</body>
+
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
